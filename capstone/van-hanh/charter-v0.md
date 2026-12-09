@@ -1,4 +1,4 @@
-# Charter quản trị dữ liệu CaseCo · v0 · Nhóm …
+# Charter quản trị dữ liệu CaseCo · v0 · Nhóm bachancs1
 
 > Charter này lớn dần qua 13 ngày. Chép các mục đã điền ở Ngày 2–7 từ fork Ngày 7. Ngày 8 điền mục "Tuân thủ pháp luật về AI". Các mục khác để nguyên dòng "Điền ở Ngày …".
 
@@ -81,7 +81,11 @@
 
 ## Tuân thủ pháp luật về AI
 
-Điền ở Ngày 8.
+- Thị trường CaseCo hoạt động và luật về AI áp dụng ở mỗi nơi: **Việt Nam**: Luật Trí tuệ nhân tạo 134/2025/QH15 (hiệu lực 1/3/2026), Nghị định 142/2026/NĐ-CP, danh mục rủi ro cao theo Quyết định 33/2026/QĐ-TTg (hiệu lực 15/8/2026); luôn áp dụng thêm Luật 91/2025/QH15 Điều 30 về xử lý dữ liệu cá nhân bằng AI và khoản 8 Điều 3 Bộ luật Lao động 2019. **Ba Lan (EU)**: …
+- Số hệ thống rủi ro cao theo từng luật, và hệ thống nào hai luật xếp khác nhau ([capstone/khung-ai/xep-loai-rui-ro.csv](../khung-ai/xep-loai-rui-ro.csv)): theo Luật 134/2025, **0/7** hệ thống AI trong danh mục là rủi ro cao (không hệ thống nào thuộc 6 lĩnh vực của QĐ 33/2026); 1 hệ thống rủi ro trung bình (Chatbot hỗ trợ khách, A06), 6 hệ thống rủi ro thấp. Theo EU AI Act: … Hệ thống hai luật xếp khác nhau: …
+- Ai trong CaseCo tự phân loại hệ thống trước khi đưa vào sử dụng, và ai ký hồ sơ phân loại: owner nghiệp vụ của từng hệ thống (cột `owner_tuan_thu`) tự phân loại theo mẫu hồ sơ ở Điều 10 Luật 134/2025, Trưởng phòng Pháp chế rà soát căn cứ, **Giám đốc Tuân thủ ký** hồ sơ phân loại và hồ sơ thông báo qua Cổng một cửa (với mức trung bình và cao). Phân loại lại mỗi khi đổi mục đích, mở thị trường mới (ví dụ Ba Lan) hoặc tích hợp mô hình mới.
+- Ba nghĩa vụ ưu tiên nhất và hạn hoàn thành: (1) **Tự phân loại và lập hồ sơ cho cả 7 hệ thống AI** (VN-PL), thông báo Chatbot qua Cổng một cửa: hạn **2027-03**, owner từng hệ thống, Giám đốc Tuân thủ ký; (2) **Minh bạch cho Chatbot hỗ trợ khách** (VN-MB; EU-T50-1, đã áp dụng ở EU từ 2/8/2026): báo khách đang trò chuyện với AI trước khi mở ở Ba Lan, hạn **2027-01**, Giám đốc Chăm sóc khách hàng; (3) **Hệ thống quản lý rủi ro và quản trị dữ liệu huấn luyện (EU-RM, EU-DG) cho DriverFast, SafeScore và Phát hiện gian lận** nếu dùng ở EU: hạn **2027-09**, trước mốc 2/12/2027 cho hệ thống thuộc Phụ lục III.
+- Khung quản lý dùng để tổ chức việc tuân thủ: **NIST AI RMF 1.0** làm khung việc hằng ngày: Govern (chính sách AI, Hội đồng AI phê duyệt hệ thống rủi ro cao, đào tạo), Map (danh mục AI và người bị ảnh hưởng), Measure (kiểm định thiên lệch DriverFast, red-team Chatbot), Manage (huấn luyện lại hay dừng, ứng phó sự cố, kênh khiếu nại). **ISO/IEC 42001:2023** làm hệ thống quản lý AI có thể chứng nhận, vì khách hàng EU (hãng taxi Berlin) cần bằng chứng bên thứ ba và hệ thống quản lý chất lượng (EU-QMS) có thể xây trên nền ISO/IEC 42001. Lý do chọn: NIST miễn phí, dễ chia việc theo 4 chức năng; ISO/IEC 42001 cho chứng nhận để chứng minh với đối tác và cơ quan quản lý ở cả hai thị trường.
 
 > Thay dòng "Điền ở Ngày 8." bằng các ý dưới đây, mỗi ý một gạch đầu dòng, không để lại "…":
 >
