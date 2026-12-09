@@ -1,7 +1,7 @@
 # Bảng Phân Công Công Việc & Quy Trình Git · Nhóm `bachancs1` (Day 08)
 
 - **Tên nhóm:** `bachancs1`
-- **Quy mô:** 3 thành viên (tạm ẩn danh, sẽ cập nhật tên GitHub từng thành viên sau khi chốt phân vai)
+- **Quy mô:** 3 thành viên (đã chốt tên GitHub trên fork công khai, giữ ẩn họ tên thật và MSSV)
 - **Học phần:** Track 5 · Day 08 – AI Law & Standards
 - **Repo fork chính thức của nhóm:** `https://github.com/double-n-021/K5-L3-Track5-DAY08-bachancs1-AIRegulation`
 
@@ -40,13 +40,13 @@ Trước khi hoàn thành bất kỳ phần việc nào, bắt buộc tạo nhá
 4. Chạy script kiểm tra tương ứng không còn lỗi `✗` rồi mới mở PR.
 5. Có ít nhất **1 thành viên khác review chéo** (kiểm tra số điều luật, vai trò, không sửa `du-lieu/`) rồi mới bấm **Merge pull request** vào `main`.
 
-## 2. Danh sách 3 thành viên (ẩn danh – cập nhật sau)
+## 2. Danh sách 3 thành viên (theo tên GitHub, giữ ẩn họ tên và MSSV)
 
-| Mã thành viên | Tên GitHub (cập nhật sau) | Hướng phụ trách chính |
+| Mã thành viên | Tên GitHub | Hướng phụ trách chính |
 |---|---|---|
-| **Thành viên 1** (`M1`) | `@member-1` *(chưa phân, cập nhật sau)* | Chủ trì EU AI Act, phạm vi áp dụng, vai trò & Điều 25, ca biên `U02` SafeScore, rà soát PR pháp lý |
-| **Thành viên 2** (`M2`) | `@member-2` *(chưa phân, cập nhật sau)* | Chủ trì Luật AI Việt Nam (`134/2025`, `NĐ 142/2026`, `QĐ 33/2026`), so sánh hai luật, ca biên `U06` Phát hiện gian lận |
-| **Thành viên 3** (`M3`) | `@member-3` *(chưa phân, cập nhật sau)* | Chủ trì NIST AI RMF, ánh xạ mã nghĩa vụ, chạy script kiểm thử (`scripts/*`, `labkit`), tổng hợp Capstone & điều phối PR |
+| **Thành viên 1** (`M1`) | `@double-n-021` | Chủ trì EU AI Act, phạm vi áp dụng, vai trò & Điều 25, ca biên `U02` SafeScore, rà soát PR pháp lý |
+| **Thành viên 2** (`M2`) | `@nghongsan` | Chủ trì Luật AI Việt Nam (`134/2025`, `NĐ 142/2026`, `QĐ 33/2026`), so sánh hai luật, ca biên `U06` Phát hiện gian lận |
+| **Thành viên 3** (`M3`) | `@laminh-h` | Chủ trì NIST AI RMF, ánh xạ mã nghĩa vụ, chạy script kiểm thử (`scripts/*`, `labkit`), tổng hợp Capstone & điều phối PR |
 
 ## 3. Lịch luân phiên 3 vai chuẩn theo Chu trình (khớp `TEAM.md`)
 
@@ -69,15 +69,15 @@ Ba vai đổi sau mỗi chu trình để cả 3 thành viên đều nắm cả p
 
 | STT | Hạng mục | Tệp phụ trách | Branch | Người làm chính | Người review PR | Lệnh kiểm tra trước khi PR | Trạng thái |
 |---:|---|---|---|---|---|---|---|
-| 0 | Thiết lập phân công nhóm | `PHAN_CONG_NHOM.md`, `TEAM.md` | `docs/phan-cong-bachancs1` | `M3` | `M1`, `M2` | `python check_setup.py` | Đang mở PR |
-| 1 | Chu trình 1 · EU AI Act | `ngay-08/bac-eu.csv` | `feat/c1-eu-ai-act` | `M1` | `M2` | `python scripts/kiem_bac_eu.py` | Chưa bắt đầu |
-| 2 | Chu trình 2 · Hai luật | `ngay-08/so-sanh.csv` | `feat/c2-luat-ai-vn` | `M2` | `M3` | `python scripts/kiem_so_sanh.py` | Chưa bắt đầu |
-| 3 | Chu trình 3 · NIST AI RMF | `ngay-08/nist.csv` | `feat/c3-nist-rmf` | `M3` | `M1` | `python scripts/kiem_nist.py` | Chưa bắt đầu |
-| 4 | Lab 8 · Ma trận nghĩa vụ (`U01–U10`) | `ngay-08/ma-tran.csv`, `ket-qua/ma-tran-nghia-vu.md` | `feat/lab8-ma-tran-nghia-vu` | `M1` (bậc EU & vai), `M2` (mức VN), `M3` (nghĩa vụ & xuất bảng) | Chéo 3 người | `python scripts/kiem_ma_tran.py` | Chưa bắt đầu |
-| 5 | Lab 8 · Hai ca biên & Ghi chép | `ngay-08/tranh-luan.md`, `ngay-08/lab-8.md` | `feat/lab8-ca-bien-va-ghichep` | `M2` (`U06`, câu 1–2), `M1` (`U02`, câu 3 & nguồn EU), `M3` (nguồn NIST/ISO & câu Ngày 9) | `M3`, `M1` | `python -m labkit` | Chưa bắt đầu |
-| 6 | Mở rộng · Sự cố sau triển khai | `ngay-08/su-co.csv` | `feat/ext-su-co-ai` | `M3` | `M1` | `python scripts/kiem_su_co.py` | Tùy chọn |
-| 7 | Capstone · Danh mục, Xếp loại & Charter | `capstone/khung-ai/danh-muc-ai.csv`, `xep-loai-rui-ro.csv`, `capstone/van-hanh/charter-v0.md` | `feat/capstone-tuan-thu-ai` | `M3` (khung & kiểm tra), `M1` (cột EU & mục EU), `M2` (cột VN & mục VN) | Chéo 3 người | `python scripts/kiem_xep_loai.py` và `python -m labkit --capstone` | Chưa bắt đầu |
-| 8 | Ghi chú ôn tập & Cập nhật tên thành viên | `ngay-08/ghi-chu-hoc-tap.md`, `TEAM.md` | `docs/ghi-chu-hoc-tap` | `M1`, `M2`, `M3` | Cả nhóm | `python -m labkit --capstone` | Chưa bắt đầu |
+| 0 | Thiết lập phân công nhóm | `PHAN_CONG_NHOM.md`, `TEAM.md` | `docs/phan-cong-bachancs1` | `M3` | `M1`, `M2` | `python check_setup.py` | Đã merge (PR #1) |
+| 1 | Chu trình 1 · EU AI Act | `ngay-08/bac-eu.csv` | `feat/c1-eu-ai-act` | `M1` | `M2` | `python scripts/kiem_bac_eu.py` | Đã merge (PR #2) |
+| 2 | Chu trình 2 · Hai luật | `ngay-08/so-sanh.csv` | `feat/c2-luat-ai-vn` | `M2` | `M3` | `python scripts/kiem_so_sanh.py` | Đã merge (PR #3) |
+| 3 | Chu trình 3 · NIST AI RMF | `ngay-08/nist.csv` | `feat/c3-nist-rmf` | `M3` | `M1` | `python scripts/kiem_nist.py` | Đã merge (PR #4) |
+| 4 | Lab 8 · Ma trận nghĩa vụ (`U01–U10`) | `ngay-08/ma-tran.csv`, `ket-qua/ma-tran-nghia-vu.md` | `feat/lab8-ma-tran-nghia-vu` | `M1` (bậc EU & vai), `M2` (mức VN), `M3` (nghĩa vụ & xuất bảng) | Chéo 3 người | `python scripts/kiem_ma_tran.py` | Đã merge (PR #6) |
+| 5 | Lab 8 · Hai ca biên & Ghi chép | `ngay-08/tranh-luan.md`, `ngay-08/lab-8.md` | `feat/lab8-ca-bien-va-ghichep` | `M2` (`U06`, câu 1–2), `M1` (`U02`, câu 3 & nguồn EU), `M3` (nguồn NIST/ISO & câu Ngày 9) | `M3`, `M1` | `python -m labkit` | Đã merge (PR #7) |
+| 6 | Mở rộng · Sự cố sau triển khai | `ngay-08/su-co.csv` | `feat/ext-su-co-ai` | `M3` | `M1` | `python scripts/kiem_su_co.py` | Đã merge (PR #5) |
+| 7 | Capstone · Danh mục, Xếp loại & Charter | `capstone/khung-ai/danh-muc-ai.csv`, `xep-loai-rui-ro.csv`, `capstone/van-hanh/charter-v0.md` | `feat/capstone-tuan-thu-ai` | `M3` (khung & kiểm tra), `M1` (cột EU & mục EU), `M2` (cột VN & mục VN) | Chéo 3 người | `python scripts/kiem_xep_loai.py` và `python -m labkit --capstone` | Đã merge (PR #8) |
+| 8 | Ghi chú ôn tập & Cập nhật thành viên | `ngay-08/ghi-chu-hoc-tap.md`, `TEAM.md` | `docs/ghi-chu-hoc-tap` | `M1`, `M2`, `M3` | Cả nhóm | `python -m labkit --capstone` | Đang mở PR (`docs/ghi-chu-hoc-tap`) |
 
 ## 5. Checklist kiểm duyệt trước khi Merge mọi PR
 

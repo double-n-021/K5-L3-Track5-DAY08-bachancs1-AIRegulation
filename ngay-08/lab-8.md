@@ -1,6 +1,6 @@
 # Lab 8: ghi chép của nhóm
 
-**Nhóm:** bachancs1   **Thành viên có mặt:** Nguyên (M1), San (M2), Lâm Minh (M3)
+**Nhóm:** bachancs1   **Thành viên có mặt:** Nguyên (M1), San (M2), Lam Minh (M3)
 
 ## Ba câu hỏi
 1. Hệ thống nào hai luật xếp khác nhau nhiều nhất? Vì sao hai luật khác nhau ở chỗ đó? **MoodCam (U05)** khác nhiều nhất: EU xếp **bị cấm** (Điều 5, suy luận cảm xúc ở nơi làm việc), còn Việt Nam không có lệnh cấm tương ứng trong Điều 7 Luật 134/2025, và hệ thống cũng không dùng ở Việt Nam. Nhóm thứ hai là **DriverFast (U01), SafeScore (U02), Phát hiện gian lận (U06)**: EU xếp **rủi ro cao** vì Phụ lục III điểm 4 bao gồm tuyển dụng và quản lý người lao động, còn Việt Nam chỉ xếp **thấp** vì danh mục QĐ 33/2026 chưa có lĩnh vực tuyển dụng, lao động. Lý do: EU định nghĩa rủi ro cao theo **mục đích sử dụng tác động tới quyền cơ bản**, còn Việt Nam theo **danh mục lĩnh vực cụ thể** do Thủ tướng ban hành (ngân hàng, giao thông, y tế, giáo dục). Ngược lại, **PayLater (U08)** và **Robotaxi (U09)** là rủi ro cao ở Việt Nam nhưng không thuộc phạm vi EU vì chỉ chạy ở Việt Nam.
