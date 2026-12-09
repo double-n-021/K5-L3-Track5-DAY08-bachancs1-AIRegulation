@@ -5,13 +5,13 @@
 
 ## U02 · SafeScore: có phải rủi ro cao theo EU AI Act không?
 
-**Lập luận xếp rủi ro cao:** …
+**Lập luận xếp rủi ro cao:** Theo Điều 6(2) và Phụ lục III điểm 4(b) EU AI Act (Quy định (EU) 2024/1689), hệ thống AI dùng để ra quyết định ảnh hưởng đến điều kiện làm việc, thăng tiến, chấm dứt quan hệ hợp đồng hoặc giám sát và đánh giá hiệu suất, hành vi của người lao động thuộc bậc rủi ro cao. SafeScore thu thập tần suất phanh gấp, tăng tốc và tốc độ theo từng mã tài xế để xếp hạng, làm giảm thưởng và có thể dẫn tới tạm ngừng tài khoản tại Ba Lan. Nếu tài xế nền tảng được luật EU hoặc pháp luật Ba Lan xem thuộc phạm vi người lao động hoặc người tự doanh chịu quản lý thuật toán, SafeScore rơi trực tiếp vào Phụ lục III điểm 4(b). Vì hệ thống lập hồ sơ hành vi cho từng cá nhân (profiling), câu chặn tại Điều 6(3) khóa hoàn toàn các điều kiện miễn trừ ngay cả khi có Trưởng nhóm Vận hành duyệt lại trước khi tạm ngừng.
 
-**Lập luận không xếp rủi ro cao:** …
+**Lập luận không xếp rủi ro cao:** Phụ lục III điểm 4(b) gắn với quan hệ việc làm và quản lý người lao động. Nếu theo pháp luật Ba Lan tài xế dùng app CaseCo được xác định là đối tác kinh doanh độc lập thuần túy (không phát sinh quan hệ lao động hay người lao động nền tảng thuộc phạm vi điểm 4(b)), hoặc nếu CaseCo tách hoàn toàn SafeScore khỏi quyết định thưởng/phạt và tạm ngừng tài khoản để chỉ dùng như công cụ phản hồi tự nguyện về kỹ năng lái xe an toàn, thì hệ thống không rơi vào Phụ lục III và có thể xếp mức `TOI_THIEU` (vẫn tuân thủ GDPR cho dữ liệu vị trí/hành vi).
 
-**Kết luận của nhóm:** …
+**Kết luận của nhóm:** Xếp **rủi ro cao (`CAO`, Phụ lục III điểm 4(b))** theo nguyên tắc thận trọng khi chuẩn bị mở dịch vụ tại Ba Lan, tương thích với mức tác động nội bộ `CAO` đã đánh giá ở Ngày 7. Giả định của nhóm: (1) tài xế nền tảng tại Ba Lan có khả năng cao thuộc phạm vi bảo vệ của quy định lao động/Phụ lục III điểm 4(b); (2) điểm SafeScore tiếp tục gắn trực tiếp với xét thưởng và tạm ngừng tài khoản như mô tả hiện tại. Hệ quả lựa chọn: nếu xếp sai xuống `TOI_THIEU` mà cơ quan giám sát EU kết luận thuộc `CAO`, CaseCo chịu rủi ro bị đình chỉ tại Ba Lan và xử phạt theo Điều 99(4) (tối đa 15 triệu EUR hoặc 3% doanh thu toàn cầu); ngược lại chuẩn bị theo hướng `CAO` trước `02/12/2027` giúp tận dụng bộ bằng chứng chung với ISO/IEC 42001 và yêu cầu kiểm định công bằng Ngày 7. Theo Luật 134/2025 của Việt Nam, hệ thống ở mức `THAP` vì không thuộc 6 lĩnh vực trong danh mục QĐ 33/2026.
 
-**Câu hỏi cần Pháp chế trả lời:** …
+**Câu hỏi cần Pháp chế trả lời:** (1) Theo pháp luật Ba Lan và hướng dẫn của Ủy ban châu Âu về Phụ lục III điểm 4(b), tài xế đối tác chạy app CaseCo tại Ba Lan có thuộc phạm vi "người lao động" bị điều chỉnh khi dùng SafeScore xét thưởng và tạm ngừng tài khoản không? (2) Nếu CaseCo bỏ cơ chế giảm thưởng/tạm ngừng tài khoản và chỉ dùng SafeScore để cảnh báo an toàn tự nguyện cho tài xế, hệ thống có được chuyển xuống mức `TOI_THIEU` không?
 
 ## U06 · Phát hiện gian lận: có phải rủi ro cao theo EU AI Act không?
 
